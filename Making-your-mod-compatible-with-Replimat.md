@@ -26,7 +26,21 @@ For [**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetai
 
 ## Blacklisting meals
 
-(coming soon)
+If your mod contains meals that should never be replicated by Replimat Terminals (e.g. physically impossible to replicate, culturally protected, or should only available from your mod's cooking benches), you can add them to the Replimat Computer's internal `disallowedMeals` blacklist in your mod's compatibility patch:
+
+```xml
+<!-- Example: Blacklist ruined grills from Vanilla Cooking Expanded, as they have no recipes and aren't possible to replicate in the first place anyway -->
+
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReplimatComputer"]/comps/li[@Class="Replimat.CompProperties_ReplimatRestrictions"]/disallowedMeals</xpath>
+    <value>
+        <li>VCE_RuinedSimpleGrill</li>
+        <li>VCE_RuinedFineGrill</li>
+        <li>VCE_RuinedLavishGrill</li>
+        <li>VCE_RuinedGourmetGrill</li>
+    </value>
+</li>
+```
 
 ## Blacklisting meal ingredients
 
