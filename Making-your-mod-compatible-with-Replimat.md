@@ -3,12 +3,12 @@ By default, Replimat is intrinsically compatible with nearly all third-party mod
 However, modders wishing to fine-tune how Replimat interacts with their own mods may consult the guides on this page. While the Replimat mod is periodically updated with patches for popular third-party mods, it is preferable that mod authors ensure compatibility with Replimat on their end.
 
 ## Contents
-* [A note regarding meal ingredient generation](#a-note-regarding-meal-ingredient-generation)
+* [How meal ingredient generation works](#how-meal-ingredient-generation-works)
 * [Blacklisting meals](#blacklisting-meals)
 * [Blacklisting meal ingredients](#blacklisting-meal-ingredients)
 * [Putting it all together](#putting-it-all-together)
 
-## A note regarding meal ingredient generation
+## How meal ingredient generation works
 
 (coming soon)
 
