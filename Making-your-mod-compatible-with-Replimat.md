@@ -20,7 +20,7 @@ Next, if the intended eater pawn has an ideology, meal ingredients are selective
 * Fungus preferred will have all other plant ingredients replaced with fungus
 * Fungus despised will have any fungus removed
 
-The final ingredient list is then assigned to the meal being replicated.
+Finally, the compiled ingredient list is assigned to the meal being replicated.
 
 For [**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2134308519), additional logic ensures meals only have up to one condiment.
 
