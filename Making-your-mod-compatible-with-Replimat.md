@@ -66,6 +66,4 @@ If your mod contains ingredients that should never be used in any meal replicate
 ```
 
 ## Putting it all together
-Below is an example of a compatibility patch file for a fictitious mod, which should be placed inside the `Patches` subfolder inside the mod's root directory:
-
-(coming soon)
+Further examples can be found in the mod's [Patches directory](https://github.com/sumghai/Replimat/tree/master/Common/Patches).
