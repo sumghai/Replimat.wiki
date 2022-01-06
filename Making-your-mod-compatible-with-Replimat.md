@@ -44,7 +44,26 @@ If your mod contains meals that should never be replicated by Replimat Terminals
 
 ## Blacklisting meal ingredients
 
-(coming soon)
+If your mod contains ingredients that should never be used in any meal replicated by Replimat Terminals (e.g. physically impossible to replicate, limited availability, inappropriate), you can add them to the Replimat Computer's internal `disallowedIngredients` blacklist in your mod's compatibility patch:
+
+```xml
+<!-- Example: For Vanilla Cooking Expanded:
+- Blacklist canned ingredients, as Replimat conceptually makes food preservation irrelevant
+- Blacklist resurrector mechanites, as they are meant to only be available as VCE quest rewards or trader inventory
+ -->
+
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReplimatComputer"]/comps/li[@Class="Replimat.CompProperties_ReplimatRestrictions"]/disallowedIngredients</xpath>
+    <value>
+        <li>VCE_CannedMeat</li>
+        <li>VCE_CannedProduce</li>
+        <li>VCE_CannedFruit</li>
+        <li>VCE_CannedAP</li>
+        <li>VCE_CannedFish</li>
+        <li>VCE_DigestibleResurrectorNanites</li>
+    </value>
+</li>
+```
 
 ## Putting it all together
 Below is an example of a compatibility patch file for a fictitious mod, which should be placed inside the `Patches` subfolder inside the mod's root directory:
