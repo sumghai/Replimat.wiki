@@ -6,6 +6,7 @@ However, modders wishing to fine-tune how Replimat interacts with their own mods
 * [How meal ingredient generation works](#how-meal-ingredient-generation-works)
 * [Blacklisting meals](#blacklisting-meals)
 * [Blacklisting meal ingredients](#blacklisting-meal-ingredients)
+* [Allowing hoppers to accept other items](#allowing-hoppers-to-accept-other-items)
 * [Putting it all together](#putting-it-all-together)
 
 ## How meal ingredient generation works
@@ -66,6 +67,30 @@ If your mod contains ingredients that should never be used in any meal replicate
     </value>
 </li>
 ```
+
+## Allowing hoppers to accept other items
+
+If your mod contains new raw food items or other organic resources, you can add them to the Replimat Hopper's storage filters, so that they are converted into nutrient feedstock:
+
+```xml
+<!-- Example: Allow hoppers to process raw strange meat from the Call of Cthulhu - Cosmic Horrors mod -->
+
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReplimatHopper"]/building/fixedStorageSettings/filter/categories</xpath>
+    <value>
+        <li>ROM_StrangeMeatRaw</li>
+    </value>
+</li>
+
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReplimatHopper"]/building/defaultStorageSettings/filter/categories</xpath>
+    <value>
+        <li>ROM_StrangeMeatRaw</li>
+    </value>
+</li>
+```
+
+Note that the conversion is based on the item's mass, so you can potentially write patches to allow Hoppers to recycle typically inedible or zero-nutrition organic resources (e.g. Wood Logs)
 
 ## Putting it all together
 Further examples can be found in the mod's [Patches directory](https://github.com/sumghai/Replimat/tree/master/Common/Patches).
