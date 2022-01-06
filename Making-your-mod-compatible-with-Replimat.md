@@ -10,7 +10,19 @@ However, modders wishing to fine-tune how Replimat interacts with their own mods
 
 ## How meal ingredient generation works
 
-(coming soon)
+Once a pawn operating a Replimat Terminal randomly chooses a desired meal based on their own food restriction policy (or that of the patient/prisoner they are feeding), Replimat first checks whether the meal makes use of ingredients and has a recipe where the meal is the sole product.
+
+If a valid recipe is found, meal ingredients are generated based on the recipe's allowed ingredient categories and/or fixed ingredients required. At this stage, humanlike and insectoid meats are usually excluded, as are any [blacklisted ingredients](#blacklisting-meal-ingredients). Any duplicate ingredients are also removed.
+
+Next, if the intended eater pawn has an ideology, meal ingredients are selectively replaced depending on the associated precepts:
+* Cannibals will have all other meats replaced with human meat
+* Insect meat lovers will have all other meats replaced with insect meat
+* Fungus preferred will have all other plant ingredients replaced with fungus
+* Fungus despised will have any fungus removed
+
+The final ingredient list is then assigned to the meal being replicated.
+
+For [**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2134308519), additional logic ensures meals only have up to one condiment.
 
 ## Blacklisting meals
 
