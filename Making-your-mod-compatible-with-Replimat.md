@@ -7,7 +7,7 @@ However, modders wishing to fine-tune how Replimat interacts with their own mods
 * [Blacklisting meals](#blacklisting-meals)
 * [Blacklisting meal ingredients](#blacklisting-meal-ingredients)
 * [Allowing hoppers to accept other items](#allowing-hoppers-to-accept-other-items)
-* [Putting it all together](#putting-it-all-together)
+* [Examples](#examples)
 
 ## How meal ingredient generation works
 
@@ -92,5 +92,5 @@ If your mod contains new raw food items or other organic resources, you can add 
 
 Note that the conversion is based on the item's mass, so you can potentially write patches to allow Hoppers to recycle typically inedible or zero-nutrition organic resources (e.g. Wood Logs)
 
-## Putting it all together
+## Examples
 Further examples can be found in the mod's [Patches directory](https://github.com/sumghai/Replimat/tree/master/Common/Patches).
