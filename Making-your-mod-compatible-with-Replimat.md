@@ -22,7 +22,9 @@ Next, if the intended eater pawn has an ideology, meal ingredients are selective
 
 Finally, the compiled ingredient list is assigned to the meal being replicated.
 
-For [**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2134308519), additional logic ensures meals only have up to one condiment.
+**Note:** For [**Vanilla Cooking Expanded**](https://steamcommunity.com/workshop/filedetails/?id=2134308519) and its submodules, additional logic is used to:
+ - Limit meals to only have up to one condiment
+ - Look up recipes for cooked soups and stews (by identifying which uncooked equivalents they originated from)
 
 ## Blacklisting meals
 
