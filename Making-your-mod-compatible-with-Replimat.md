@@ -6,6 +6,7 @@ However, modders wishing to fine-tune how Replimat interacts with their own mods
 * [How meal ingredient generation works](#how-meal-ingredient-generation-works)
 * [Blacklisting meals](#blacklisting-meals)
 * [Blacklisting meal ingredients](#blacklisting-meal-ingredients)
+* [Adding different survival meal types for batch replication](#adding-different-survival-meal-types-for-batch-replication)
 * [Allowing hoppers to accept other items](#allowing-hoppers-to-accept-other-items)
 * [Examples](#examples)
 
@@ -64,6 +65,25 @@ If your mod contains ingredients that should never be used in any meal replicate
         <li>VCE_CannedAP</li>
         <li>VCE_CannedFish</li>
         <li>VCE_DigestibleResurrectorNanites</li>
+    </value>
+</li>
+```
+
+## Adding different survival meal types for batch replication
+
+Replimat Terminals come with a Batch Make Packaged Survival Meal gizmo, which allows players to replicate multiple survival meals for use in caravans and emergency stockpiles. By default, the only available type is the standard Packaged survival meal.
+
+If your mod introduces new types of survival meals, you can add them to the Replimat Computer's internal `batchReplicableSurvivalMeals` list in your mod's compatibility patch:
+
+```xml
+<!-- Example: Add UCF MREs and the UCF Humanitarian Daily Rations from Lethe - Lost Technologies of the United Colonial Federation mod to the list of survival meal types that can be batch replicated for emergency stockpiling
+ -->
+
+<li Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="ReplimatComputer"]/comps/li[@Class="Replimat.CompProperties_ReplimatRestrictions"]/batchReplicableSurvivalMeals</xpath>
+    <value>
+        <li>Lethe_SurvivalMealMilitary</li>
+        <li>Lethe_SurvivalMealCivilian</li>
     </value>
 </li>
 ```
