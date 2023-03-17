@@ -15,7 +15,8 @@ However, compatibility patches are also included to handle special use cases, as
 |[**Call of Cthulhu - Cosmic Horrors**](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)|• Replimat Hoppers accept raw meat from various eldritch abominations as input|
 |[**Common Sense**](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193)|• Mod must be loaded after Replimat|
 |[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• Replimat Sewage Recycler available, which converts sewage into nutrient feedstock and clean water<br>• Not available in Lite Mode|
-|[**Fertile Fields**](https://steamcommunity.com/sharedfiles/filedetails/?id=2012735237)|• Replimat Hoppers accept Plant Scraps as input|
+|[**Fertile Fields**](https://steamcommunity.com/sharedfiles/filedetails/?id=2012735237)|• Replimat Hoppers accept Plant Scraps, Raw Compost and Rotten Mush as inputs|
+|[**Hemofungus**](https://steamcommunity.com/sharedfiles/filedetails/?id=2882143237)|• Hemofungus meals have been bugfixed to be replicable by Replimat Terminals|
 |[**Humanoid Alien Races**](https://steamcommunity.com/workshop/filedetails/?id=839005762)|• Alien colonists and prisoners powered by this framework can generally use Replimats<br>• Non-fleshy/non-organic races will need to be patched by their respective mod authors to disallow them from being recycled by Cadaver Processors|
 |[**Kobolds of the Rim**](https://steamcommunity.com/sharedfiles/filedetails/?id=2569480318)|• Kobold bones patched to recategorize them as resources to prevent conflicts with Replimat Cadaver Reprocessors|
 |[**Pawnmorpher**](https://steamcommunity.com/sharedfiles/filedetails/?id=1786466855)|• Chaobulb, Cowmorph cheese, Glowvine, Mutagenic eggs, Mutagenic milk, Mutanite salt are blacklisted and will never be used as ingredients in replicated meals|
