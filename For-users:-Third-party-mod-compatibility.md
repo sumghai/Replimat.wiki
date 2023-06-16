@@ -12,6 +12,7 @@ However, compatibility patches are also included to handle special use cases, as
 # Compatible mods
 |Mod|Details|
 |---|---|
+|[**Ambition of the Cosmic**](https://steamcommunity.com/workshop/filedetails/?id=1802857253)|• Meals from the mod are not automatically replicable by colonists, but can only be batch-replicated|
 |[**Call of Cthulhu - Cosmic Horrors**](https://steamcommunity.com/sharedfiles/filedetails/?id=765890823)|• Replimat Hoppers accept raw meat from various eldritch abominations as input|
 |[**Common Sense**](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193)|• Mod must be loaded after Replimat|
 |[**Dubs Bad Hygiene**](https://steamcommunity.com/sharedfiles/filedetails/?id=836308268)|• Replimat Sewage Recycler available, which converts sewage into nutrient feedstock and clean water<br>• Not available in Lite Mode|
