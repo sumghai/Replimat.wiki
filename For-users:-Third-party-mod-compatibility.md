@@ -8,6 +8,7 @@ However, compatibility patches are also included to handle special use cases, as
 |Royalty|• No patches required|
 |Ideology|• Ingredients of replicated meals will usually respect diet precepts (e.g. cannibalism, insect meat, fungus), as long as the meal's recipe allows it|
 |Biotech|• Babies can be bottle fed with replicated baby food|
+|Anomaly|• Twisted meat is blacklisted and will never be used as an ingredient in replicated meals|
 
 # Compatible mods
 |Mod|Details|
