@@ -22,6 +22,16 @@ If you have a mod that adds new types of survival meals, you can [patch Replimat
 
 ***
 
+#### Q: Why doesn't the Replimat Corpse Processor accept animal corpses?
+
+The Corpse Processor is designed to work around the "butchered humanlike corpse" mood debuff by offering a more dignified method of directly converting humanoid corpses into Replimat feedstock, while also eliminating the "tainted by human meat" debuffs in meal ingredients.
+
+On the other hand, butchering animals yields additional useful products besides meat (such as fur and leather), without the same debuffs from butchering humans. Allowing the Corpse Processor to also break down animal corpses would sidestep an otherwise-useful production chain entirely.
+
+There are no plans to add an auto-butcher or Repli-Butcher building to this mod.
+
+***
+
 #### Q: Could this mod be made compatible with Vanilla Nutrient Paste Expanded?
 A: No, there are no plans for compatibility with VNPE.
 
