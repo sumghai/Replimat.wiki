@@ -48,3 +48,10 @@ A: Yes, but that will be the focus of a different, separate mod.
 A: This was implemented based on player feedback from Discord and private messaging.
 
 If your colony owns advanced Glittertech/Ultratech facilities such as a Replimat system, it would naturally attract unwanted attention of other factions, as they will envy your ability to rapidly and efficiently provide meals and wonder what other wonderful toys you can afford.
+
+***
+
+#### Q: Why do I still get the low food warning alert in the sidebar?
+A: This is by design - while a Replimat system can cater for most of your colonists' daily nutritional needs, a power or system failure would render your Replimat Terminals useless, cutting off access to food.
+
+To suppress this warning, use the batch survival meal gizmo button to replicate a sufficient quantity of packaged survival meals, and store it in your colony's stockpiles for use in emergencies.
